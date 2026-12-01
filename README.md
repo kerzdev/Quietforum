@@ -1,5 +1,7 @@
 # QuietForum
 
+https://quietforum-e8hyrai6.manus.space/
+
 QuietForum is a pseudonymous discussion forum built with React, Express, tRPC, Drizzle, and the managed MySQL database. The web experience is phone-first responsive and touch-friendly; the API is organized so a dedicated mobile client can be added later. Visitors can browse and create an account with a username and password; new registrations receive ordinary member access, and only the existing site-owner administrator can use moderator tools. Members can write, reply, vote, save posts, and use their private profile and inbox. The moderator dashboard includes privacy-conscious account activity totals without third-party analytics.
 
 - `pnpm dev`: development server; honors `PORT` (default 3000).
